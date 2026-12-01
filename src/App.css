@@ -1,0 +1,281 @@
+
+/* ENCABEZADO */
+.header {
+  background-color: #17452f;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.header h1 {
+  font-size: 35px;
+  margin: 0;
+}
+
+.header p {
+  color: #f4d58d;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+/* MENU DE NAVEGACION */
+.navbar {
+  background-color: #a52d35;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 18px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+.navbar a:hover {
+  color: #f4d58d;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido {
+  background-color: #f5f1e8;
+  min-height: 500px;
+  text-align: center;
+  padding: 50px 20px;
+  min-width: 0;
+}
+
+.contenido h2 {
+  color: #17452f;
+  font-size: 32px;
+}
+
+.contenido p {
+  color: #6b5b45;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+
+/* PIE DE PAGINA */
+.footer {
+  background-color: #17452f;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer h3 {
+  color: #f4d58d;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+/* SECCION PRINCIPAL DE INICIO */
+.hero {
+  padding: 50px 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TARJETA DE BIENVENIDA */
+.hero-card {
+  background-color: #fffaf0;
+  padding: 45px 30px;
+  text-align: center;
+  border-radius: 15px;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* TITULO */
+.hero h2 {
+  color: #17452f;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* BOTÓN NAVIDEÑO */
+.boton-navidad {
+  display: inline-block;
+  background: linear-gradient(135deg, #a52d35, #7d1f28);
+  color: white;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.boton-navidad:hover {
+  background: linear-gradient(135deg, #17452f, #236b47);
+  color: #f4d58d;
+  transform: translateY(-4px);
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+/* DESCRIPCION */
+.hero p {
+  color: #6b5b45;
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.7;
+}
+
+/* GALERÍA NAVIDEÑA */
+.galeria-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+/* IMÁGENES */
+.galeria-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* TITULOS */
+.galeria-card h5 {
+  color: #17452f;
+  padding: 18px 10px;
+  margin: 0;
+  font-size: 18px;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.galeria-card:hover {
+  transform: translateY(-6px);
+}
+
+
+/* TARJETA DEL CONTADOR */
+.contador-card {
+  background-color: #fffaf0;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 40px 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* MENSAJE NAVIDEÑO */
+.mensaje-navidad {
+  color: #17452f;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 25px;
+  line-height: 1.6;
+}
+
+
+/* DISTRIBUCIÓN DEL CONTENIDO Y REDES SOCIALES */
+.layout-principal {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  min-height: 500px;
+}
+
+
+/* COLUMNA DE REDES SOCIALES */
+.redes-sociales {
+  background-color: #fffaf0;
+  padding: 35px 20px;
+  text-align: center;
+  border-left: 2px solid #e5dccb;
+}
+
+.redes-sociales h2 {
+  color: #17452f;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.redes-sociales a {
+  display: block;
+  color: #a52d35;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 20px 0;
+  font-size: 17px;
+}
+
+.redes-sociales a:hover {
+  color: #17452f;
+}
+
+
+/* CARRUSEL DE TRADICIONES */
+#carruselNavidad {
+  width: 100%;
+  max-width: 550px;
+  margin: 30px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* IMAGENES CUADRADAS */
+.imagen-carrusel {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+/* TEXTO DE LAS IMAGENES */
+#carruselNavidad .carousel-caption {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  padding: 12px;
+  bottom: 20px;
+}
+
+#carruselNavidad .carousel-caption h5 {
+  color: #f4d58d;
+  font-size: 23px;
+}
+
+#carruselNavidad .carousel-caption p {
+  color: white;
+  font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  #carruselNavidad {
+    max-width: 100%;
+  }
+
+  #carruselNavidad .carousel-caption h5 {
+    font-size: 18px;
+  }
+
+  #carruselNavidad .carousel-caption p {
+    font-size: 12px;
+  }
+}
